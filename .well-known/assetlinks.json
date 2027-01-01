@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.rleoncito0129.twa",
+        "sha256_cert_fingerprints": ["BF:40:D1:B2:C5:AF:50:93:8D:97:88:04:DC:87:56:47:7D:83:F6:6A:7D:E0:AA:84:6E:7D:10:45:9F:D7:59:0D"]
+      }
+    }]
